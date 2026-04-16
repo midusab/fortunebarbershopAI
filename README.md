@@ -1,0 +1,2 @@
+# fortunebarbershopAI
+ai
